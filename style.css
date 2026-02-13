@@ -1,0 +1,131 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #0b3c5d;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+/* Section */
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+h2 {
+  color: #0b3c5d;
+  margin-top: 40px;
+}
+
+/* Sir photo animations */
+.sir-photo img {
+  width: 200px;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(0,0,0,0.25);
+  margin-bottom: 20px;
+
+  opacity: 0;
+  transform: scale(0.8);
+  animation: fadeZoom 1.5s ease-out forwards,
+             float 4s ease-in-out infinite;
+}
+
+.sir-photo img:hover {
+  box-shadow: 0 0 25px rgba(11, 60, 93, 0.7);
+  transition: 0.4s;
+}
+
+/* Animations */
+@keyframes fadeZoom {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-10px) scale(1); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Scroll animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+/* 📱 Mobile Responsive Styles */
+@media (max-width: 768px) {
+
+  header h1 {
+    font-size: 26px;
+  }
+
+  header p {
+    font-size: 15px;
+  }
+
+  section {
+    padding: 25px 15px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+
+  .sir-photo img {
+    width: 150px;
+  }
+
+}
+
+/* 📱 Very small devices */
+@media (max-width: 480px) {
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .sir-photo img {
+    width: 130px;
+  }
+
+}
